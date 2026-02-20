@@ -1,0 +1,105 @@
+:root {
+  --primary: #2563eb;      /* blue */
+  --secondary: #111827;    /* dark navbar */
+  --light: #f9fafb;        /* background */
+  --card: #ffffff;         /* card background */
+  --text: #111827;         /* main text */
+  --muted: #6b7280;        /* muted text */
+  --danger: #dc2626;       /* red */
+  --border: #e5e7eb;       /* border */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: var(--light);
+  color: var(--text);
+}
+
+a {
+  text-decoration: none;
+}
+
+.page-container {
+  padding: 30px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: white;
+}
+
+.btn-dark {
+  background: var(--secondary);
+  color: white;
+}
+
+.input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+select.input {
+  cursor: pointer;
+}
+
+.navbar {
+  width: 100%;
+  background: var(--secondary);
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.navbar-right {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-link {
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.nav-link:hover {
+  color: var(--primary);
+}
